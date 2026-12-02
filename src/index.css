@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans bg-[#F9F9FC] text-[#14141B] antialiased;
+  }
+}
+
+.hero-dot-bg {
+  background-color: #F7F7FC;
+  background-image: radial-gradient(#DDDCEB 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+.cta-dot-bg {
+  background-color: #5B3DF5;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.16) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-[#F9F9FC] text-[#14141B] antialiased;
+  }
+}
+
+.hero-dot-bg {
+  background-color: #F7F7FC;
+  background-image: radial-gradient(#DDDCEB 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+.cta-dot-bg {
+  background-color: #5B3DF5;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.16) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
