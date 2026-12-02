@@ -1,0 +1,208 @@
+{
+  "defaultQuery": "web development",
+  "totalResultsCount": "1,284",
+  "sortOptions": [
+    "Most relevant",
+    "Highest rated",
+    "Newest",
+    "Price: low to high",
+    "Price: high to low"
+  ],
+  "ratingsFilter": [
+    { "value": 4.5, "label": "4.5 & up", "count": "412" },
+    { "value": 4.0, "label": "4.0 & up", "count": "986" },
+    { "value": 3.5, "label": "3.5 & up", "count": "1,180" },
+    { "value": 3.0, "label": "3.0 & up", "count": "1,240" }
+  ],
+  "filterGroups": [
+    {
+      "id": "duration",
+      "title": "Video duration",
+      "options": [
+        { "value": "0-3", "label": "0–3 hours", "count": "214" },
+        { "value": "3-6", "label": "3–6 hours", "count": "302" },
+        { "value": "6-17", "label": "6–17 hours", "count": "488" },
+        { "value": "17+", "label": "17+ hours", "count": "280" }
+      ]
+    },
+    {
+      "id": "topic",
+      "title": "Topic",
+      "options": [
+        { "value": "React JS", "label": "React JS", "count": "412" },
+        { "value": "Next.js", "label": "Next.js", "count": "96" },
+        { "value": "Node.js", "label": "Node.js", "count": "188" },
+        { "value": "JavaScript", "label": "JavaScript", "count": "520" }
+      ]
+    },
+    {
+      "id": "level",
+      "title": "Level",
+      "options": [
+        { "value": "All levels", "label": "All levels", "count": "402" },
+        { "value": "Beginner", "label": "Beginner", "count": "611" },
+        { "value": "Intermediate", "label": "Intermediate", "count": "224" },
+        { "value": "Expert", "label": "Expert", "count": "47" }
+      ]
+    },
+    {
+      "id": "price",
+      "title": "Price",
+      "options": [
+        { "value": "Paid", "label": "Paid", "count": "1,190" },
+        { "value": "Free", "label": "Free", "count": "94" }
+      ]
+    },
+    {
+      "id": "features",
+      "title": "Features",
+      "options": [
+        { "value": "Downloadable PDF notes", "label": "Downloadable PDF notes", "count": "640" },
+        { "value": "Quizzes", "label": "Quizzes", "count": "512" },
+        { "value": "Coding exercises", "label": "Coding exercises", "count": "284" },
+        { "value": "Certificate", "label": "Certificate", "count": "1,032" }
+      ]
+    }
+  ],
+  "defaultFilters": {
+    "minRating": 4.5,
+    "duration": ["6-17", "17+"],
+    "topic": [],
+    "level": [],
+    "price": [],
+    "features": []
+  },
+  "courses": [
+    {
+      "id": "nextjs-15-fullstack",
+      "title": "Full-Stack Web Development with Next.js 15",
+      "description": "Build and deploy 5 production apps with React, Next.js, Node and PostgreSQL.",
+      "instructor": "Rohan Mehta",
+      "rating": 4.7,
+      "reviews": "18,240",
+      "reviewsNum": 18240,
+      "meta": "42 total hours · 186 lectures · Beginner",
+      "hours": 42,
+      "durationBucket": "17+",
+      "topics": ["Next.js", "React JS"],
+      "level": "Beginner",
+      "priceType": "Paid",
+      "price": "₹499",
+      "priceNum": 499,
+      "originalPrice": "₹3,199",
+      "features": ["Downloadable PDF notes", "Quizzes", "Coding exercises", "Certificate"],
+      "badge": { "text": "Bestseller", "variant": "yellow" },
+      "thumb": { "symbol": "</>", "bg": "#E7DFF9", "accent": "#6B52D9" }
+    },
+    {
+      "id": "complete-javascript",
+      "title": "The Complete JavaScript Course: Zero to Expert",
+      "description": "Modern JavaScript from scratch — ES2024, async, DOM and real projects.",
+      "instructor": "Neha Gupta",
+      "rating": 4.8,
+      "reviews": "32,104",
+      "reviewsNum": 32104,
+      "meta": "58 total hours · 312 lectures · All levels",
+      "hours": 58,
+      "durationBucket": "17+",
+      "topics": ["JavaScript"],
+      "level": "All levels",
+      "priceType": "Paid",
+      "price": "₹549",
+      "priceNum": 549,
+      "originalPrice": "₹3,499",
+      "features": ["Downloadable PDF notes", "Quizzes", "Coding exercises", "Certificate"],
+      "badge": { "text": "Highest rated", "variant": "peach" },
+      "thumb": { "symbol": "JS", "bg": "#F2EDBE", "accent": "#7E6D1F" }
+    },
+    {
+      "id": "react-redux-depth",
+      "title": "React & Redux in Depth — Build 8 Projects",
+      "description": "Hooks, context, Redux Toolkit and testing, with 8 portfolio projects.",
+      "instructor": "Neha Gupta",
+      "rating": 4.6,
+      "reviews": "9,412",
+      "reviewsNum": 9412,
+      "meta": "22 total hours · 140 lectures · Intermediate",
+      "hours": 22,
+      "durationBucket": "17+",
+      "topics": ["React JS", "JavaScript"],
+      "level": "Intermediate",
+      "priceType": "Paid",
+      "price": "₹499",
+      "priceNum": 499,
+      "originalPrice": "₹2,999",
+      "features": ["Downloadable PDF notes", "Quizzes", "Certificate"],
+      "badge": null,
+      "thumb": { "symbol": "{}", "bg": "#DCE8FA", "accent": "#3B6EB8" }
+    },
+    {
+      "id": "node-express-postgres",
+      "title": "Node.js, Express & PostgreSQL APIs",
+      "description": "Design secure REST APIs with auth, payments and deployment.",
+      "instructor": "Karan Singh",
+      "rating": 4.6,
+      "reviews": "8,208",
+      "reviewsNum": 8208,
+      "meta": "20 total hours · 118 lectures · Intermediate",
+      "hours": 20,
+      "durationBucket": "17+",
+      "topics": ["Node.js", "JavaScript"],
+      "level": "Intermediate",
+      "priceType": "Paid",
+      "price": "₹449",
+      "priceNum": 449,
+      "originalPrice": "₹2,799",
+      "features": ["Downloadable PDF notes", "Coding exercises", "Certificate"],
+      "badge": { "text": "New", "variant": "mint" },
+      "thumb": { "symbol": "API", "bg": "#D7EFE5", "accent": "#2F7D63" }
+    },
+    {
+      "id": "html-css-bootcamp",
+      "title": "HTML & CSS Bootcamp for Absolute Beginners",
+      "description": "Build 10 responsive websites and learn Flexbox, Grid and accessibility.",
+      "instructor": "Karan Singh",
+      "rating": 4.7,
+      "reviews": "21,330",
+      "reviewsNum": 21330,
+      "meta": "12 total hours · 96 lectures · Beginner",
+      "hours": 12,
+      "durationBucket": "6-17",
+      "topics": ["JavaScript"],
+      "level": "Beginner",
+      "priceType": "Paid",
+      "price": "₹399",
+      "priceNum": 399,
+      "originalPrice": "₹1,999",
+      "features": ["Downloadable PDF notes", "Quizzes", "Certificate"],
+      "badge": null,
+      "thumb": { "symbol": "<h1>", "bg": "#F7E1D3", "accent": "#B0572A" }
+    },
+    {
+      "id": "typescript-react-devs",
+      "title": "TypeScript for React Developers",
+      "description": "Type-safe components, generics and patterns you'll use every day.",
+      "instructor": "Rohan Mehta",
+      "rating": 4.7,
+      "reviews": "4,902",
+      "reviewsNum": 4902,
+      "meta": "9 total hours · 72 lectures · Intermediate",
+      "hours": 9,
+      "durationBucket": "6-17",
+      "topics": ["React JS", "Next.js"],
+      "level": "Intermediate",
+      "priceType": "Paid",
+      "price": "₹449",
+      "priceNum": 449,
+      "originalPrice": "₹2,499",
+      "features": ["Downloadable PDF notes", "Coding exercises", "Certificate"],
+      "badge": null,
+      "thumb": { "symbol": "TS", "bg": "#E7DFF9", "accent": "#6B52D9" }
+    }
+  ],
+  "pagination": {
+    "currentPage": 1,
+    "pages": [1, 2, 3],
+    "totalPages": 129
+  }
+}

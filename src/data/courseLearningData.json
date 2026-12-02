@@ -1,0 +1,214 @@
+{
+  "defaultCourseId": "nextjs-15-fullstack",
+  "courseId": "nextjs-15-fullstack",
+  "courseTitle": "Full-Stack Web Development with Next.js 15",
+  "progressCompleted": 119,
+  "progressTotal": 186,
+  "instructor": {
+    "name": "Rohan Mehta",
+    "initials": "RM",
+    "role": "Instructor"
+  },
+  "player": {
+    "videoUrl": "https://www.youtube.com/watch?v=118V40UDvxc",
+    "currentTime": "08:24",
+    "totalDuration": "14:10",
+    "progressPercent": 59.6,
+    "playbackRate": "1.25×",
+    "codeLines": [
+      "function Parent() {",
+      "  const [qty, setQty] = useState(0);",
+      "  return (",
+      "    <>",
+      "      <Header qty={qty} />",
+      "      <ProductList onAdd={() => setQty(q => q + 1)} />",
+      "    </>",
+      "  );",
+      "}"
+    ]
+  },
+  "coursesById": {
+    "nextjs-15-fullstack": {
+      "courseTitle": "Full-Stack Web Development with Next.js 15",
+      "instructor": { "name": "Rohan Mehta", "initials": "RM", "role": "Instructor" },
+      "videoUrl": "https://www.youtube.com/watch?v=118V40UDvxc",
+      "lessonTitle": "Lifting state up",
+      "eyebrow": "SECTION 3 · LECTURE 14",
+      "description": "When two components need the same data, move the state to their closest common parent and pass it down as props. You'll refactor the cart counter so the header and product list stay in sync."
+    },
+    "complete-javascript": {
+      "courseTitle": "The Complete JavaScript Course: Zero to Expert",
+      "instructor": { "name": "Neha Gupta", "initials": "NG", "role": "Instructor" },
+      "videoUrl": "https://www.youtube.com/watch?v=PkZNo7MFNFg",
+      "lessonTitle": "Async JavaScript & Promises",
+      "eyebrow": "SECTION 5 · LECTURE 28",
+      "description": "Understand the JavaScript event loop, Promises, and async/await patterns to fetch real API data cleanly without callback hell."
+    },
+    "react-redux-depth": {
+      "courseTitle": "React & Redux in Depth — Build 8 Projects",
+      "instructor": { "name": "Neha Gupta", "initials": "NG", "role": "Instructor" },
+      "videoUrl": "https://www.youtube.com/watch?v=bMknfKXIFA8",
+      "lessonTitle": "Custom Hooks & State Architecture",
+      "eyebrow": "SECTION 4 · LECTURE 19",
+      "description": "Extract reusable stateful logic into custom React hooks and share predictable state across complex multi-screen applications."
+    },
+    "node-express-postgres": {
+      "courseTitle": "Node.js, Express & PostgreSQL APIs",
+      "instructor": { "name": "Karan Singh", "initials": "KS", "role": "Instructor" },
+      "videoUrl": "https://www.youtube.com/watch?v=Oe421EPjeBE",
+      "lessonTitle": "Building Secure REST Endpoints",
+      "eyebrow": "SECTION 3 · LECTURE 12",
+      "description": "Structure Express routers, validate request payloads, and connect PostgreSQL queries with connection pooling."
+    },
+    "html-css-bootcamp": {
+      "courseTitle": "HTML & CSS Bootcamp for Absolute Beginners",
+      "instructor": { "name": "Karan Singh", "initials": "KS", "role": "Instructor" },
+      "videoUrl": "https://www.youtube.com/watch?v=mU6anWqZJcc",
+      "lessonTitle": "Responsive Layouts with CSS Grid",
+      "eyebrow": "SECTION 4 · LECTURE 16",
+      "description": "Build flexible two-dimensional page grids that adapt smoothly across mobile, tablet, and desktop breakpoints."
+    },
+    "typescript-react-devs": {
+      "courseTitle": "TypeScript for React Developers",
+      "instructor": { "name": "Rohan Mehta", "initials": "RM", "role": "Instructor" },
+      "videoUrl": "https://www.youtube.com/watch?v=30LWjhZzg50",
+      "lessonTitle": "Generic Props & Discriminated Unions",
+      "eyebrow": "SECTION 2 · LECTURE 9",
+      "description": "Write type-safe reusable React components using generics, union narrowing, and strict event handler types."
+    },
+    "python-data-science": {
+      "courseTitle": "Data Science & Machine Learning with Python",
+      "instructor": { "name": "Dr. Vikram Rao", "initials": "VR", "role": "Instructor" },
+      "videoUrl": "https://www.youtube.com/watch?v=rfscVS0vtbw",
+      "lessonTitle": "Exploratory Data Analysis with Pandas",
+      "eyebrow": "SECTION 3 · LECTURE 15",
+      "description": "Clean messy datasets, compute grouped aggregations, and uncover trends using Pandas DataFrames."
+    },
+    "figma-masterclass": {
+      "courseTitle": "UI/UX Design Masterclass: Figma to Handoff",
+      "instructor": { "name": "Ananya Iyer", "initials": "AI", "role": "Instructor" },
+      "videoUrl": "https://www.youtube.com/watch?v=jwCmIBJ8Jtc",
+      "lessonTitle": "Auto Layout & Component Variants",
+      "eyebrow": "SECTION 3 · LECTURE 11",
+      "description": "Create responsive UI components in Figma using Auto Layout constraints, spacing tokens, and interactive variants."
+    },
+    "stock-market-finance": {
+      "courseTitle": "Stock Market & Personal Finance, Decoded",
+      "instructor": { "name": "Kavya Sharma", "initials": "KS", "role": "Instructor" },
+      "videoUrl": "https://www.youtube.com/watch?v=rfscVS0vtbw",
+      "lessonTitle": "Reading Financial Statements",
+      "eyebrow": "SECTION 2 · LECTURE 8",
+      "description": "Evaluate revenue growth, operating margins, and free cash flow before making long-term equity decisions."
+    },
+    "ai-apps-python-llms": {
+      "courseTitle": "Build AI Apps with Python & LLMs",
+      "instructor": { "name": "Dr. Vikram Rao", "initials": "VR", "role": "Instructor" },
+      "videoUrl": "https://www.youtube.com/watch?v=rfscVS0vtbw",
+      "lessonTitle": "Prompt Templates & Tool Calling",
+      "eyebrow": "SECTION 2 · LECTURE 7",
+      "description": "Build structured LLM workflows with deterministic JSON outputs, retrieval context, and safe tool execution."
+    }
+  },
+  "tabs": ["Overview", "Notes (PDF)", "Q&A", "My notes", "Announcements", "Reviews"],
+  "activeLesson": {
+    "id": "lec-15",
+    "eyebrow": "SECTION 3 · LECTURE 14",
+    "title": "Lifting state up",
+    "description": "When two components need the same data, move the state to their closest common parent and pass it down as props. You'll refactor the cart counter so the header and product list stay in sync.",
+    "chapters": [
+      { "time": "00:00", "seconds": 0, "title": "The problem: two counters out of sync" },
+      { "time": "03:05", "seconds": 185, "title": "Finding the closest common parent" },
+      { "time": "05:48", "seconds": 348, "title": "Passing callbacks down" },
+      { "time": "10:30", "seconds": 630, "title": "Refactor and test the cart" }
+    ]
+  },
+  "notesCard": {
+    "fileName": "Section 3 notes.pdf",
+    "meta": "Page 4 of 18 · 2.4 MB",
+    "pageHeading": "3.2 Lifting state up",
+    "pageTextPrefix": "Lift shared state to the",
+    "pageTextHighlight": "closest common ancestor",
+    "pageTextSuffix": ". The parent owns the value and passes an updater down."
+  },
+  "extraTabContent": {
+    "Notes (PDF)": [
+      { "title": "Section 1 notes.pdf", "pages": "18 pages", "size": "1.9 MB" },
+      { "title": "Section 2 notes.pdf", "pages": "24 pages", "size": "2.8 MB" },
+      { "title": "Section 3 notes.pdf", "pages": "18 pages", "size": "2.4 MB" }
+    ],
+    "Q&A": [
+      {
+        "author": "Priya N.",
+        "time": "2 days ago",
+        "question": "Should we pass the setter directly or wrap it in a handler callback?",
+        "answer": "Wrapping in a semantic callback like onAdd keeps child components decoupled from state internals."
+      },
+      {
+        "author": "Aditya S.",
+        "time": "5 days ago",
+        "question": "When should I switch from lifting state up to Context API?",
+        "answer": "Once prop drilling spans more than 2–3 intermediate components, Context or a store becomes cleaner."
+      }
+    ],
+    "My notes": [
+      {
+        "time": "05:48",
+        "text": "Pass callback props down; keep state in the lowest common parent component."
+      }
+    ],
+    "Announcements": [
+      {
+        "author": "Rohan Mehta",
+        "time": "1 week ago",
+        "title": "Updated Section 3 code repository for Next.js 15.1",
+        "body": "Pull the latest starter branch to follow along with the updated TypeScript types."
+      }
+    ],
+    "Reviews": [
+      {
+        "author": "Priya N.",
+        "rating": 5,
+        "comment": "Best structured course I've taken. The PDF notes are gold for revision before interviews."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "sec-2",
+      "title": "Section 2: App Router",
+      "summary": "14 / 14 · 3hr 5min",
+      "defaultExpanded": false,
+      "items": [
+        { "id": "lec-2-1", "title": "1. File-based routing overview", "type": "video", "meta": "12min", "completed": true, "videoUrl": "https://www.youtube.com/watch?v=118V40UDvxc" },
+        { "id": "lec-2-2", "title": "2. Nested layouts & loading UI", "type": "video", "meta": "16min", "completed": true, "videoUrl": "https://www.youtube.com/watch?v=bMknfKXIFA8" }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "title": "Section 3: State & data flow",
+      "summary": "4 / 9 · 1hr 52min",
+      "defaultExpanded": true,
+      "items": [
+        { "id": "lec-11", "title": "11. Intro to state", "type": "video", "meta": "6min", "completed": true, "videoUrl": "https://www.youtube.com/watch?v=bMknfKXIFA8" },
+        { "id": "lec-12", "title": "12. The useState hook", "type": "video", "meta": "12min", "completed": true, "videoUrl": "https://www.youtube.com/watch?v=PkZNo7MFNFg" },
+        { "id": "lec-13", "title": "13. Events & forms", "type": "video", "meta": "8min", "completed": true, "videoUrl": "https://www.youtube.com/watch?v=mU6anWqZJcc" },
+        { "id": "lec-14", "title": "14. Derived state", "type": "video", "meta": "8min", "completed": true, "videoUrl": "https://www.youtube.com/watch?v=30LWjhZzg50" },
+        { "id": "lec-15", "title": "15. Lifting state up", "type": "video", "meta": "14min", "completed": false, "hasResources": true, "videoUrl": "https://www.youtube.com/watch?v=118V40UDvxc" },
+        { "id": "lec-16", "title": "16. Section 3 notes", "type": "pdf", "meta": "PDF · 18 pages", "completed": false },
+        { "id": "lec-17", "title": "17. Context API", "type": "video", "meta": "12min", "completed": false, "videoUrl": "https://www.youtube.com/watch?v=bMknfKXIFA8" },
+        { "id": "lec-18", "title": "18. Reducers", "type": "video", "meta": "14min", "completed": false, "videoUrl": "https://www.youtube.com/watch?v=Oe421EPjeBE" },
+        { "id": "lec-19", "title": "19. Quiz: State & data flow", "type": "quiz", "meta": "Quiz · 10 questions", "completed": false }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "title": "Section 4: PostgreSQL & Prisma",
+      "summary": "0 / 18 · 4hr 10min",
+      "defaultExpanded": false,
+      "items": [
+        { "id": "lec-4-1", "title": "20. Relational data modelling", "type": "video", "meta": "18min", "completed": false, "videoUrl": "https://www.youtube.com/watch?v=Oe421EPjeBE" },
+        { "id": "lec-4-2", "title": "21. Setting up Prisma schema", "type": "video", "meta": "15min", "completed": false, "videoUrl": "https://www.youtube.com/watch?v=118V40UDvxc" }
+      ]
+    }
+  ]
+}
