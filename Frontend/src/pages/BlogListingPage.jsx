@@ -1,10 +1,15 @@
+
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import homepageData from '../data/homepageData.json';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import BlogArtwork from '../components/BlogArtwork';
-import { blogArticles, blogCategories, featuredArticle } from '../data/blogData';
+import {
+  blogArticles,
+  blogCategories,
+  featuredArticle,
+} from '../data/blogData';
 
 export default function BlogListingPage() {
   const [activeCategory, setActiveCategory] = useState('All');
@@ -19,6 +24,7 @@ export default function BlogListingPage() {
     return blogArticles.filter((article) => {
       const matchesCategory =
         activeCategory === 'All' || article.category === activeCategory;
+
       const searchableText =
         `${article.title} ${article.excerpt} ${article.category} ${article.author}`.toLowerCase();
 
@@ -31,7 +37,6 @@ export default function BlogListingPage() {
 
     if (!email.trim()) return;
 
-    // Frontend-only state. Connect this form to the newsletter API before launch.
     setSubscriptionMessage(
       'Thanks! The form is working in the frontend preview. Connect the newsletter API to save subscriptions.',
     );
@@ -44,6 +49,7 @@ export default function BlogListingPage() {
 
       <main className="flex-1">
         <section className="mx-auto max-w-[1160px] px-4 pb-14 pt-9 sm:px-6 sm:pt-12">
+
           <div className="mb-7">
             <p className="mb-2 text-[10px] font-bold tracking-[0.16em] text-[#5B3DF5]">
               THE LEARNOVA BLOG
@@ -53,12 +59,13 @@ export default function BlogListingPage() {
             </h1>
           </div>
 
-          <article className="mb-7 grid overflow-hidden rounded-2xl border border-[#E7E5EF] bg-white shadow-[0_2px_10px_rgba(22,20,45,0.04)] md:grid-cols-[1.18fr_0.92fr]">
-            <Link
-              to={`/blog/${featuredArticle.slug}`}
-              className="group block min-h-[205px] p-3 sm:min-h-[245px] sm:p-4"
-              aria-label={`Read ${featuredArticle.title}`}
-            >
+          {/* Featured Article - Entire card clickable */}
+          <Link
+            to={`/blog/${featuredArticle.slug}`}
+            aria-label={`Read ${featuredArticle.title}`}
+            className="group mb-7 grid overflow-hidden rounded-2xl border border-[#E7E5EF] bg-white shadow-[0_2px_10px_rgba(22,20,45,0.04)] md:grid-cols-[1.18fr_0.92fr]"
+          >
+            <div className="block min-h-[205px] p-3 sm:min-h-[245px] sm:p-4">
               <BlogArtwork
                 label={featuredArticle.artwork}
                 bg={featuredArticle.background}
@@ -66,7 +73,7 @@ export default function BlogListingPage() {
                 size="feature"
                 className="h-full min-h-[190px] transition-transform duration-300 group-hover:scale-[0.99] sm:min-h-[215px]"
               />
-            </Link>
+            </div>
 
             <div className="flex flex-col justify-center px-5 pb-6 pt-2 sm:px-7 sm:py-7">
               <p className="mb-3 text-[10px] font-bold uppercase tracking-[0.12em] text-[#5B3DF5]">
@@ -75,19 +82,20 @@ export default function BlogListingPage() {
                   Featured · {featuredArticle.readingTime}
                 </span>
               </p>
-              <Link
-                to={`/blog/${featuredArticle.slug}`}
-                className="font-serif text-[23px] font-bold leading-[1.13] tracking-[-0.025em] text-[#14141B] transition-colors hover:text-[#5B3DF5] sm:text-[27px]"
-              >
+
+              <h2 className="font-serif text-[23px] font-bold leading-[1.13] tracking-[-0.025em] text-[#14141B] transition-colors group-hover:text-[#5B3DF5] sm:text-[27px]">
                 {featuredArticle.title}
-              </Link>
+              </h2>
+
               <p className="mt-3 text-[13px] leading-[1.6] text-[#666675]">
                 {featuredArticle.excerpt}
               </p>
+
               <div className="mt-4 flex items-center gap-2.5">
                 <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#14141B] text-[9px] font-bold text-white">
                   {featuredArticle.initials}
                 </span>
+
                 <span className="text-[11px] font-semibold text-[#3F3F4B]">
                   {featuredArticle.author}
                   <span className="ml-2 font-normal text-[#8A8A99]">
@@ -96,8 +104,9 @@ export default function BlogListingPage() {
                 </span>
               </div>
             </div>
-          </article>
+          </Link>
 
+          {/* Category Filters and Search */}
           <div className="mb-6 flex flex-col gap-4 border-b border-[#E6E5ED] pb-4 lg:flex-row lg:items-center lg:justify-between">
             <div className="flex min-w-0 flex-wrap items-center gap-2">
               {blogCategories.map((category) => {
@@ -136,36 +145,46 @@ export default function BlogListingPage() {
             </label>
           </div>
 
+          {/* Blog Cards - Entire card clickable */}
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {filteredArticles.map((article) => (
-              <article
+              <Link
                 key={article.id}
-                className="overflow-hidden rounded-xl border border-[#E7E5EF] bg-white p-2.5 shadow-[0_2px_8px_rgba(22,20,45,0.035)]"
+                to={`/blog/${article.slug}`}
+                aria-label={`Read ${article.title}`}
+                className="group block h-full"
               >
-                <BlogArtwork
-                  label={article.artwork}
-                  bg={article.background}
-                  accent={article.accent}
-                  className="h-[150px] sm:h-[165px]"
-                />
-                <div className="px-1.5 pb-2 pt-3">
-                  <p className="mb-1.5 text-[9px] font-bold uppercase tracking-[0.13em] text-[#5B3DF5]">
-                    {article.category}
-                  </p>
-                  <h2 className="font-serif text-[17px] font-bold leading-[1.2] tracking-[-0.015em] text-[#14141B]">
-                    {article.title}
-                  </h2>
-                  <p className="mt-2 min-h-[38px] text-[11px] leading-[1.5] text-[#666675]">
-                    {article.excerpt}
-                  </p>
-                  <p className="mt-3 text-[10px] text-[#777787]">
-                    {article.author} · {article.date} · {article.readingTime}
-                  </p>
-                </div>
-              </article>
+                <article className="h-full overflow-hidden rounded-xl border border-[#E7E5EF] bg-white p-2.5 shadow-[0_2px_8px_rgba(22,20,45,0.035)] transition-shadow duration-200 group-hover:shadow-[0_5px_16px_rgba(22,20,45,0.09)]">
+                  <BlogArtwork
+                    label={article.artwork}
+                    bg={article.background}
+                    accent={article.accent}
+                    className="h-[150px] sm:h-[165px]"
+                  />
+
+                  <div className="px-1.5 pb-2 pt-3">
+                    <p className="mb-1.5 text-[9px] font-bold uppercase tracking-[0.13em] text-[#5B3DF5]">
+                      {article.category}
+                    </p>
+
+                    <h2 className="font-serif text-[17px] font-bold leading-[1.2] tracking-[-0.015em] text-[#14141B] transition-colors group-hover:text-[#5B3DF5]">
+                      {article.title}
+                    </h2>
+
+                    <p className="mt-2 min-h-[38px] text-[11px] leading-[1.5] text-[#666675]">
+                      {article.excerpt}
+                    </p>
+
+                    <p className="mt-3 text-[10px] text-[#777787]">
+                      {article.author} · {article.date} · {article.readingTime}
+                    </p>
+                  </div>
+                </article>
+              </Link>
             ))}
           </div>
 
+          {/* No Results */}
           {filteredArticles.length === 0 && (
             <div className="rounded-xl border border-dashed border-[#D8D6E3] bg-white px-5 py-12 text-center">
               <p className="font-serif text-lg font-bold text-[#14141B]">
@@ -187,6 +206,7 @@ export default function BlogListingPage() {
             </div>
           )}
 
+          {/* Load More */}
           {filteredArticles.length > 0 && (
             <div className="flex flex-col items-center pt-8">
               <button
@@ -196,6 +216,7 @@ export default function BlogListingPage() {
               >
                 {showEndMessage ? 'You’re all caught up' : 'Load more articles'}
               </button>
+
               {showEndMessage && (
                 <p role="status" className="mt-3 text-[11px] text-[#777787]">
                   These are the latest articles currently included in this frontend preview.
@@ -204,6 +225,7 @@ export default function BlogListingPage() {
             </div>
           )}
 
+          {/* Newsletter */}
           <section className="mt-9 flex flex-col gap-5 rounded-xl bg-[#17171E] px-5 py-6 text-white sm:flex-row sm:items-center sm:justify-between sm:px-7">
             <div>
               <h2 className="font-serif text-[21px] font-bold leading-tight">
@@ -214,7 +236,10 @@ export default function BlogListingPage() {
               </p>
             </div>
 
-            <form onSubmit={handleSubscribe} className="flex w-full gap-2 sm:max-w-[390px]">
+            <form
+              onSubmit={handleSubscribe}
+              className="flex w-full gap-2 sm:max-w-[390px]"
+            >
               <label className="min-w-0 flex-1">
                 <span className="sr-only">Your email address</span>
                 <input
@@ -226,6 +251,7 @@ export default function BlogListingPage() {
                   className="h-10 w-full rounded-md border border-[#D7D5E0] bg-white px-3 text-[11px] text-[#14141B] outline-none focus:border-[#8E78FF]"
                 />
               </label>
+
               <button
                 type="submit"
                 className="h-10 shrink-0 rounded-md bg-[#5B3DF5] px-4 text-[11px] font-bold text-white transition-colors hover:bg-[#4C2EE5]"
@@ -234,11 +260,13 @@ export default function BlogListingPage() {
               </button>
             </form>
           </section>
+
           {subscriptionMessage && (
             <p role="status" className="mt-3 text-center text-[11px] text-[#666675]">
               {subscriptionMessage}
             </p>
           )}
+
         </section>
       </main>
 

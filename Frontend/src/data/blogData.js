@@ -1,3 +1,4 @@
+
 export const blogCategories = [
   'All',
   'Career',
@@ -26,9 +27,11 @@ export const featuredArticle = {
 export const blogArticles = [
   {
     id: 'design-portfolio',
+    slug: '12-portfolio-mistakes-designers',
     category: 'Design',
     title: '12 portfolio mistakes that cost designers interviews',
-    excerpt: 'What hiring managers actually look for — and how to fix your case studies.',
+    excerpt:
+      'What hiring managers actually look for — and how to fix your case studies.',
     author: 'Ananya Iyer',
     date: '11 Dec',
     readingTime: '6 min read',
@@ -38,9 +41,11 @@ export const blogArticles = [
   },
   {
     id: 'sql-vs-python',
+    slug: 'sql-vs-python-for-analytics',
     category: 'Data & AI',
     title: 'SQL vs Python: what to learn first for analytics',
-    excerpt: 'A practical answer based on 2,400 analyst job listings in India.',
+    excerpt:
+      'A practical answer based on 2,400 analyst job listings in India.',
     author: 'Dr. Vikram Rao',
     date: '9 Dec',
     readingTime: '5 min read',
@@ -50,9 +55,11 @@ export const blogArticles = [
   },
   {
     id: 'sip-vs-lumpsum',
+    slug: 'sip-vs-lump-sum-mutual-funds',
     category: 'Finance',
     title: 'SIP vs lump sum: a beginner’s guide to mutual funds',
-    excerpt: 'How each works, the maths behind them and when to use which.',
+    excerpt:
+      'How each works, the maths behind them and when to use which.',
     author: 'Kavya Sharma',
     date: '7 Dec',
     readingTime: '7 min read',
@@ -62,9 +69,11 @@ export const blogArticles = [
   },
   {
     id: 'first-tech-interview',
+    slug: 'crack-your-first-tech-interview',
     category: 'Career',
     title: 'How to crack your first tech interview as a fresher',
-    excerpt: 'The 4-week prep plan our mentors give every learner.',
+    excerpt:
+      'The 4-week prep plan our mentors give every learner.',
     author: 'Karan Singh',
     date: '5 Dec',
     readingTime: '9 min read',
@@ -74,9 +83,11 @@ export const blogArticles = [
   },
   {
     id: 'react-server-components',
+    slug: 'react-server-components-explained',
     category: 'Web Dev',
     title: 'React Server Components, explained simply',
-    excerpt: 'What runs where, why it matters and how to migrate safely.',
+    excerpt:
+      'What runs where, why it matters and how to migrate safely.',
     author: 'Rohan Mehta',
     date: '3 Dec',
     readingTime: '8 min read',
@@ -86,9 +97,11 @@ export const blogArticles = [
   },
   {
     id: 'guided-learning-paths',
+    slug: 'guided-learning-paths-mentor-reviews',
     category: 'Product news',
     title: 'New: guided learning paths with mentor reviews',
-    excerpt: 'Structured, multi-course programs with projects and certificates.',
+    excerpt:
+      'Structured, multi-course programs with projects and certificates.',
     author: 'Learnova Team',
     date: '1 Dec',
     readingTime: '3 min read',
@@ -100,8 +113,10 @@ export const blogArticles = [
 
 export const roadmapArticle = {
   ...featuredArticle,
+
   intro:
     'If you’re starting from scratch in 2027, frontend development is still one of the fastest routes into a tech career in India. Companies of every size need people who can turn designs into fast, accessible web apps.',
+
   sections: {
     fundamentals: {
       id: 'month-1-2',
@@ -109,12 +124,14 @@ export const roadmapArticle = {
       body:
         'Start with the fundamentals. Build three small pages a week and publish each one. By week eight you should be comfortable with layout, forms and fetching data from an API.',
     },
+
     frameworks: {
       id: 'month-3-4',
       title: 'Month 3–4: React and Next.js',
       body:
         'Once your JavaScript is solid, learn React. Focus on components, state and data fetching before reaching for libraries. Then move to Next.js — most startups hiring freshers now expect it.',
     },
+
     projects: {
       id: 'month-5',
       title: 'Month 5: Projects',
@@ -122,7 +139,15 @@ export const roadmapArticle = {
         'In month five, combine everything into a capstone: a course marketplace, a personal finance tracker or a job board. Deploy it, write a README and record a two-minute walkthrough video.',
     },
   },
-  tags: ['#frontend', '#react', '#career', '#roadmap', '#freshers'],
+
+  tags: [
+    '#frontend',
+    '#react',
+    '#career',
+    '#roadmap',
+    '#freshers',
+  ],
+
   authorBio:
     'Senior engineer and instructor of Full-Stack Web Development with Next.js. Has mentored 18,000+ learners.',
 };
