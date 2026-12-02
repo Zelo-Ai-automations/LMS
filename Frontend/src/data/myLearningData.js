@@ -1,0 +1,130 @@
+// Demo enrollment state matching the supplied Learnova My Learning screen.
+// Replace this file with authenticated API data when the backend is connected.
+
+export const learningTabs = [
+  'All courses',
+  'My lists',
+  'Wishlist',
+  'Certificates',
+  'Downloads (PDF)',
+  'Archived',
+];
+
+export const enrolledCourses = [
+  {
+    id: 'nextjs-15-fullstack',
+    title: 'Full-Stack Web Development with Next.js 15',
+    instructor: 'Rohan Mehta',
+    category: 'Web Development',
+    progress: 64,
+    thumbnail: { symbol: '</>', bg: '#E7DFF9', accent: '#6B52D9' },
+    rating: 5,
+    lastAccessed: 8,
+    hasCertificate: false,
+  },
+  {
+    id: 'figma-masterclass',
+    title: 'UI/UX Design Masterclass: Figma to Handoff',
+    instructor: 'Ananya Iyer',
+    category: 'Design',
+    progress: 38,
+    thumbnail: { symbol: 'Ux', bg: '#F7E1D3', accent: '#B0572A' },
+    rating: 0,
+    lastAccessed: 7,
+    hasCertificate: false,
+  },
+  {
+    id: 'python-data-science',
+    title: 'Data Science & Machine Learning with Python',
+    instructor: 'Dr. Vikram Rao',
+    category: 'Data Science',
+    progress: 12,
+    thumbnail: { symbol: 'Py', bg: '#D7EFE5', accent: '#2F7D63' },
+    rating: 0,
+    lastAccessed: 6,
+    hasCertificate: false,
+  },
+  {
+    id: 'stock-market-finance',
+    title: 'Stock Market & Personal Finance, Decoded',
+    instructor: 'Kavya Sharma',
+    category: 'Finance',
+    progress: 100,
+    thumbnail: { symbol: '₹', bg: '#DCE8FA', accent: '#3B6EB8' },
+    rating: 5,
+    lastAccessed: 5,
+    hasCertificate: true,
+  },
+  {
+    id: 'spoken-english-fluency',
+    cardPath: '/courses/spoken-english-fluency',
+    title: 'Spoken English & Confident Communication',
+    instructor: 'Meera Nair',
+    category: 'Communication',
+    progress: 100,
+    thumbnail: { symbol: 'Hi', bg: '#F2EDBE', accent: '#75631A' },
+    rating: 5,
+    lastAccessed: 4,
+    hasCertificate: true,
+  },
+  {
+    id: 'ai-apps-python-llms',
+    title: 'Build AI Apps with Python & LLMs',
+    instructor: 'Dr. Vikram Rao',
+    category: 'AI & ChatGPT',
+    progress: 0,
+    thumbnail: { symbol: 'AI', bg: '#E7DFF9', accent: '#6B52D9' },
+    rating: 0,
+    lastAccessed: 3,
+    hasCertificate: false,
+  },
+  {
+    id: 'git-github-beginners',
+    cardPath: '/courses',
+    title: 'Git & GitHub for Beginners',
+    instructor: 'Karan Singh',
+    category: 'Developer Tools',
+    progress: 76,
+    thumbnail: { symbol: 'git', bg: '#D7EFE5', accent: '#2F7D63' },
+    rating: 5,
+    lastAccessed: 2,
+    hasCertificate: false,
+  },
+  {
+    id: 'typescript-react-devs',
+    title: 'TypeScript for React Developers',
+    instructor: 'Rohan Mehta',
+    category: 'Web Development',
+    progress: 22,
+    thumbnail: { symbol: 'TS', bg: '#E7DFF9', accent: '#6B52D9' },
+    rating: 0,
+    lastAccessed: 1,
+    hasCertificate: false,
+  },
+];
+
+export const sortOptions = [
+  { label: 'Recently accessed', value: 'recent' },
+  { label: 'Title: A to Z', value: 'title-asc' },
+  { label: 'Title: Z to A', value: 'title-desc' },
+  { label: 'Progress: high to low', value: 'progress-desc' },
+  { label: 'Progress: low to high', value: 'progress-asc' },
+];
+
+export const categories = [
+  'All categories',
+  'Web Development',
+  'Data Science',
+  'AI & ChatGPT',
+  'Design',
+  'Finance',
+  'Communication',
+  'Developer Tools',
+];
+
+export const progressFilters = [
+  'All progress',
+  'Not started',
+  'In progress',
+  'Completed',
+];

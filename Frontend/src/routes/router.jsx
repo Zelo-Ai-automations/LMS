@@ -3,6 +3,7 @@ import HomePage from '../pages/HomePage';
 import CourseCataloguePage from '../pages/CourseCataloguePage';
 import CourseDetailsPage from '../pages/CourseDetailsPage';
 import BlogListingPage from '../pages/BlogListingPage';
+import BlogDetailsPage from '../pages/BlogDetailsPage';
 import MyLearningPage from '../pages/MyLearningPage';
 import CourseLearningPage from '../pages/CourseLearningPage';
 
@@ -18,6 +19,10 @@ const router = createBrowserRouter([
   {
     path: '/courses/:courseId',
     element: <CourseDetailsPage />,
+  },
+  {
+    path: '/blog/:slug',
+    element: <BlogDetailsPage />,
   },
   {
     path: '/blog',
