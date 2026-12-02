@@ -1,0 +1,772 @@
+{
+  "navbar": {
+    "brand": "learnova",
+    "searchPlaceholder": "Search for anything",
+    "cartCount": 2,
+    "subNavCategories": [
+      "Development",
+      "Data Science",
+      "AI",
+      "Design",
+      "Business",
+      "Finance & Accounting",
+      "Marketing",
+      "IT & Software",
+      "Personal Development",
+      "Teaching"
+    ]
+  },
+  "hero": {
+    "announcementTag": "NEW",
+    "announcementText": "Year-end sale · courses from ₹499",
+    "headlineLine1": "Learn the skills",
+    "headlineLine2Prefix": "that",
+    "headlineHighlight": "get you hired.",
+    "description": "180+ expert-led courses with HD video, downloadable PDF notes, quizzes and certificates — built for India's next generation of developers, designers and analysts.",
+    "searchPlaceholder": "What do you want to learn?",
+    "searchButtonText": "Search",
+    "popularLabel": "Popular:",
+    "popularTags": ["React", "Python", "Figma", "SQL", "Stock market"],
+    "avatars": [
+      { "initials": "PN", "bgColor": "#5B3DF5" },
+      { "initials": "AK", "bgColor": "#EA580C" },
+      { "initials": "SR", "bgColor": "#15803D" },
+      { "initials": "VJ", "bgColor": "#2563EB" }
+    ],
+    "ratingSummary": "4.7 average rating",
+    "reviewsCount": "from 62,000+ reviews",
+    "previewCard": {
+      "codeLines": [
+        "export default function Page() {",
+        "  return <CourseGrid />;",
+        "}"
+      ],
+      "lectureTitle": "Lecture 14 · Lifting state up",
+      "courseTitle": "Full-Stack Web Development with Next.js",
+      "progress": 64,
+      "certificate": {
+        "title": "Certificate earned",
+        "subtitle": "UI/UX Masterclass"
+      },
+      "streak": {
+        "days": "12",
+        "line1": "day learning",
+        "line2": "streak"
+      },
+      "notes": {
+        "title": "Section 3 notes.pdf",
+        "subtitle": "18 pages · downloaded"
+      }
+    }
+  },
+  "stats": {
+    "items": [
+      { "value": "180+", "label": "expert-led courses" },
+      { "value": "1.2L+", "label": "learners across India" },
+      { "value": "24", "label": "free courses to start" },
+      { "value": "92%", "label": "would recommend" }
+    ],
+    "footnote": "Sample figures for design — replace with real numbers at launch."
+  },
+  "catalogue": {
+    "eyebrow": "COURSE CATALOGUE",
+    "title": "All the skills you need in one place",
+    "subtitle": "From core fundamentals to job-ready specialisations.",
+    "ctaText": "Browse all courses",
+    "tabs": [
+      "Web Development",
+      "Data Science",
+      "AI & ChatGPT",
+      "Design",
+      "Finance",
+      "Marketing",
+      "Communication"
+    ],
+    "skillsByTab": {
+      "Web Development": [
+        { "name": "React JS", "learners": "2.1L+ learners" },
+        { "name": "Next.js", "learners": "84K+ learners" },
+        { "name": "Node.js", "learners": "1.2L+ learners" },
+        { "name": "JavaScript", "learners": "3.4L+ learners" },
+        { "name": "HTML & CSS", "learners": "2.8L+ learners" },
+        { "name": "TypeScript", "learners": "96K+ learners" }
+      ],
+      "Data Science": [
+        { "name": "Python", "learners": "2.9L+ learners" },
+        { "name": "SQL", "learners": "1.8L+ learners" },
+        { "name": "Machine Learning", "learners": "1.1L+ learners" },
+        { "name": "Power BI", "learners": "74K+ learners" },
+        { "name": "Pandas", "learners": "92K+ learners" }
+      ],
+      "AI & ChatGPT": [
+        { "name": "Prompt Engineering", "learners": "1.5L+ learners" },
+        { "name": "LLM Apps", "learners": "62K+ learners" },
+        { "name": "LangChain", "learners": "48K+ learners" },
+        { "name": "RAG Systems", "learners": "39K+ learners" }
+      ],
+      "Design": [
+        { "name": "Figma", "learners": "1.4L+ learners" },
+        { "name": "UI/UX Design", "learners": "1.2L+ learners" },
+        { "name": "Design Systems", "learners": "54K+ learners" },
+        { "name": "Prototyping", "learners": "46K+ learners" }
+      ],
+      "Finance": [
+        { "name": "Stock Market", "learners": "1.9L+ learners" },
+        { "name": "Personal Finance", "learners": "1.3L+ learners" },
+        { "name": "Financial Modelling", "learners": "68K+ learners" },
+        { "name": "Excel", "learners": "2.4L+ learners" }
+      ],
+      "Marketing": [
+        { "name": "Digital Marketing", "learners": "1.6L+ learners" },
+        { "name": "SEO", "learners": "95K+ learners" },
+        { "name": "Performance Ads", "learners": "72K+ learners" },
+        { "name": "Content Strategy", "learners": "58K+ learners" }
+      ],
+      "Communication": [
+        { "name": "Spoken English", "learners": "2.2L+ learners" },
+        { "name": "Public Speaking", "learners": "88K+ learners" },
+        { "name": "Interview Prep", "learners": "1.4L+ learners" },
+        { "name": "Business Writing", "learners": "64K+ learners" }
+      ]
+    },
+    "coursesByTab": {
+      "Web Development": [
+        {
+          "id": "nextjs-15-fullstack",
+          "title": "Full-Stack Web Development with Next.js 15",
+          "instructor": "Rohan Mehta",
+          "rating": 4.7,
+          "reviews": "18,240",
+          "meta": "42 total hours · 186 lectures · Beginner",
+          "price": "₹499",
+          "originalPrice": "₹3,199",
+          "badge": { "text": "Bestseller", "variant": "yellow" },
+          "thumb": { "symbol": "</>", "bg": "#E7DFF9", "accent": "#6B52D9", "barColor": "#4F46E5" }
+        },
+        {
+          "id": "complete-javascript",
+          "title": "The Complete JavaScript Course: Zero to Expert",
+          "instructor": "Neha Gupta",
+          "rating": 4.8,
+          "reviews": "32,104",
+          "meta": "58 total hours · 312 lectures · All levels",
+          "price": "₹549",
+          "originalPrice": "₹3,499",
+          "badge": { "text": "Highest rated", "variant": "peach" },
+          "thumb": { "symbol": "JS", "bg": "#F2EDBE", "accent": "#7E6D1F", "barColor": "#8E7B21" }
+        },
+        {
+          "id": "react-redux-depth",
+          "title": "React & Redux in Depth — Build 8 Projects",
+          "instructor": "Neha Gupta",
+          "rating": 4.6,
+          "reviews": "9,412",
+          "meta": "22 total hours · 140 lectures · Intermediate",
+          "price": "₹499",
+          "originalPrice": "₹2,999",
+          "badge": null,
+          "thumb": { "symbol": "{}", "bg": "#DCE8FA", "accent": "#3B6EB8", "barColor": "#2563EB" }
+        },
+        {
+          "id": "node-express-postgres",
+          "title": "Node.js, Express & PostgreSQL APIs",
+          "instructor": "Karan Singh",
+          "rating": 4.6,
+          "reviews": "8,208",
+          "meta": "20 total hours · 118 lectures · Intermediate",
+          "price": "₹449",
+          "originalPrice": "₹2,799",
+          "badge": { "text": "New", "variant": "mint" },
+          "thumb": { "symbol": "API", "bg": "#D7EFE5", "accent": "#2F7D63", "barColor": "#0F766E" }
+        }
+      ],
+      "Data Science": [
+        {
+          "id": "python-data-science",
+          "title": "Data Science & Machine Learning with Python",
+          "instructor": "Dr. Vikram Rao",
+          "rating": 4.8,
+          "reviews": "24,915",
+          "meta": "56 total hours · 240 lectures · Beginner",
+          "price": "₹599",
+          "originalPrice": "₹3,999",
+          "badge": { "text": "Bestseller", "variant": "yellow" },
+          "thumb": { "symbol": "Py", "bg": "#D7EFE5", "accent": "#2F7D63", "barColor": "#0F766E" }
+        },
+        {
+          "id": "sql-analytics-bootcamp",
+          "title": "SQL & Data Analytics Bootcamp for Beginners",
+          "instructor": "Ananya Iyer",
+          "rating": 4.7,
+          "reviews": "14,120",
+          "meta": "26 total hours · 130 lectures · Beginner",
+          "price": "₹449",
+          "originalPrice": "₹2,799",
+          "badge": { "text": "Highest rated", "variant": "peach" },
+          "thumb": { "symbol": "SQL", "bg": "#DCE8FA", "accent": "#3B6EB8", "barColor": "#2563EB" }
+        },
+        {
+          "id": "powerbi-dashboards",
+          "title": "Power BI Dashboards & Business Intelligence",
+          "instructor": "Rohan Mehta",
+          "rating": 4.6,
+          "reviews": "6,840",
+          "meta": "19 total hours · 95 lectures · All levels",
+          "price": "₹499",
+          "originalPrice": "₹2,999",
+          "badge": null,
+          "thumb": { "symbol": "BI", "bg": "#F2EDBE", "accent": "#7E6D1F", "barColor": "#8E7B21" }
+        },
+        {
+          "id": "statistics-for-ml",
+          "title": "Applied Statistics & Probability for ML",
+          "instructor": "Dr. Vikram Rao",
+          "rating": 4.7,
+          "reviews": "5,210",
+          "meta": "24 total hours · 110 lectures · Intermediate",
+          "price": "₹549",
+          "originalPrice": "₹3,199",
+          "badge": { "text": "New", "variant": "mint" },
+          "thumb": { "symbol": "Σ", "bg": "#E7DFF9", "accent": "#6B52D9", "barColor": "#5B3DF5" }
+        }
+      ],
+      "AI & ChatGPT": [
+        {
+          "id": "ai-apps-python-llms",
+          "title": "Build AI Apps with Python & LLMs",
+          "instructor": "Dr. Vikram Rao",
+          "rating": 4.7,
+          "reviews": "3,180",
+          "meta": "16 total hours · 64 lectures · Intermediate",
+          "price": "₹649",
+          "originalPrice": "₹3,999",
+          "badge": { "text": "New", "variant": "mint" },
+          "thumb": { "symbol": "AI", "bg": "#E7DFF9", "accent": "#6B52D9", "barColor": "#5B3DF5" }
+        },
+        {
+          "id": "prompt-engineering-pro",
+          "title": "ChatGPT & Prompt Engineering Masterclass",
+          "instructor": "Karan Singh",
+          "rating": 4.6,
+          "reviews": "7,450",
+          "meta": "14 total hours · 68 lectures · Beginner",
+          "price": "₹449",
+          "originalPrice": "₹2,499",
+          "badge": { "text": "Bestseller", "variant": "yellow" },
+          "thumb": { "symbol": "GPT", "bg": "#D7EFE5", "accent": "#2F7D63", "barColor": "#0F766E" }
+        },
+        {
+          "id": "rag-agents-langchain",
+          "title": "RAG Pipelines & AI Agents with LangChain",
+          "instructor": "Rohan Mehta",
+          "rating": 4.8,
+          "reviews": "2,890",
+          "meta": "21 total hours · 92 lectures · Intermediate",
+          "price": "₹599",
+          "originalPrice": "₹3,499",
+          "badge": { "text": "Highest rated", "variant": "peach" },
+          "thumb": { "symbol": "RAG", "bg": "#DCE8FA", "accent": "#3B6EB8", "barColor": "#2563EB" }
+        },
+        {
+          "id": "ai-automation-workflows",
+          "title": "No-Code AI Workflows & Automation",
+          "instructor": "Neha Gupta",
+          "rating": 4.5,
+          "reviews": "4,120",
+          "meta": "12 total hours · 54 lectures · All levels",
+          "price": "₹499",
+          "originalPrice": "₹2,799",
+          "badge": null,
+          "thumb": { "symbol": "⚡", "bg": "#F2EDBE", "accent": "#7E6D1F", "barColor": "#8E7B21" }
+        }
+      ],
+      "Design": [
+        {
+          "id": "figma-masterclass",
+          "title": "UI/UX Design Masterclass: Figma to Handoff",
+          "instructor": "Ananya Iyer",
+          "rating": 4.7,
+          "reviews": "11,602",
+          "meta": "28 total hours · 124 lectures · Intermediate",
+          "price": "₹549",
+          "originalPrice": "₹3,199",
+          "badge": { "text": "Highest rated", "variant": "peach" },
+          "thumb": { "symbol": "Ux", "bg": "#F7E1D3", "accent": "#B0572A", "barColor": "#C2410C" }
+        },
+        {
+          "id": "design-systems-figma",
+          "title": "Scalable Design Systems & Tokens in Figma",
+          "instructor": "Ananya Iyer",
+          "rating": 4.8,
+          "reviews": "5,340",
+          "meta": "18 total hours · 82 lectures · Intermediate",
+          "price": "₹499",
+          "originalPrice": "₹2,999",
+          "badge": { "text": "Bestseller", "variant": "yellow" },
+          "thumb": { "symbol": "DS", "bg": "#E7DFF9", "accent": "#6B52D9", "barColor": "#5B3DF5" }
+        },
+        {
+          "id": "web-design-fundamentals",
+          "title": "Visual Design & Typography for Web Apps",
+          "instructor": "Kavya Sharma",
+          "rating": 4.6,
+          "reviews": "4,890",
+          "meta": "15 total hours · 70 lectures · Beginner",
+          "price": "₹449",
+          "originalPrice": "₹2,499",
+          "badge": null,
+          "thumb": { "symbol": "Aa", "bg": "#DCE8FA", "accent": "#3B6EB8", "barColor": "#2563EB" }
+        },
+        {
+          "id": "mobile-ui-prototyping",
+          "title": "Mobile App UI & Interactive Prototyping",
+          "instructor": "Ananya Iyer",
+          "rating": 4.7,
+          "reviews": "3,720",
+          "meta": "20 total hours · 96 lectures · All levels",
+          "price": "₹499",
+          "originalPrice": "₹2,799",
+          "badge": { "text": "New", "variant": "mint" },
+          "thumb": { "symbol": "UI", "bg": "#D7EFE5", "accent": "#2F7D63", "barColor": "#0F766E" }
+        }
+      ],
+      "Finance": [
+        {
+          "id": "stock-market-finance",
+          "title": "Stock Market & Personal Finance, Decoded",
+          "instructor": "Kavya Sharma",
+          "rating": 4.6,
+          "reviews": "9,310",
+          "meta": "18 total hours · 72 lectures · All levels",
+          "price": "₹449",
+          "originalPrice": "₹2,499",
+          "badge": { "text": "Bestseller", "variant": "yellow" },
+          "thumb": { "symbol": "₹", "bg": "#DCE8FA", "accent": "#3B6EB8", "barColor": "#2563EB" }
+        },
+        {
+          "id": "financial-modeling-excel",
+          "title": "Financial Modelling & Valuation in Excel",
+          "instructor": "Kavya Sharma",
+          "rating": 4.8,
+          "reviews": "6,410",
+          "meta": "24 total hours · 108 lectures · Intermediate",
+          "price": "₹549",
+          "originalPrice": "₹3,199",
+          "badge": { "text": "Highest rated", "variant": "peach" },
+          "thumb": { "symbol": "XL", "bg": "#D7EFE5", "accent": "#2F7D63", "barColor": "#0F766E" }
+        },
+        {
+          "id": "mutual-funds-tax",
+          "title": "Mutual Funds, SIPs & Tax Planning for India",
+          "instructor": "Siddharth Nair",
+          "rating": 4.7,
+          "reviews": "8,120",
+          "meta": "12 total hours · 48 lectures · Beginner",
+          "price": "₹449",
+          "originalPrice": "₹2,199",
+          "badge": null,
+          "thumb": { "symbol": "SIP", "bg": "#F2EDBE", "accent": "#7E6D1F", "barColor": "#8E7B21" }
+        },
+        {
+          "id": "fundamental-analysis",
+          "title": "Equity Research & Fundamental Analysis",
+          "instructor": "Siddharth Nair",
+          "rating": 4.6,
+          "reviews": "3,950",
+          "meta": "20 total hours · 86 lectures · Intermediate",
+          "price": "₹599",
+          "originalPrice": "₹3,499",
+          "badge": { "text": "New", "variant": "mint" },
+          "thumb": { "symbol": "EQ", "bg": "#E7DFF9", "accent": "#6B52D9", "barColor": "#5B3DF5" }
+        }
+      ],
+      "Marketing": [
+        {
+          "id": "digital-marketing-growth",
+          "title": "Digital Marketing & Performance Growth",
+          "instructor": "Meera Joshi",
+          "rating": 4.7,
+          "reviews": "10,230",
+          "meta": "25 total hours · 115 lectures · Beginner",
+          "price": "₹499",
+          "originalPrice": "₹2,999",
+          "badge": { "text": "Bestseller", "variant": "yellow" },
+          "thumb": { "symbol": "DM", "bg": "#F7E1D3", "accent": "#B0572A", "barColor": "#C2410C" }
+        },
+        {
+          "id": "seo-content-engine",
+          "title": "Technical SEO & Organic Content Strategy",
+          "instructor": "Meera Joshi",
+          "rating": 4.6,
+          "reviews": "5,410",
+          "meta": "16 total hours · 74 lectures · All levels",
+          "price": "₹449",
+          "originalPrice": "₹2,499",
+          "badge": null,
+          "thumb": { "symbol": "SEO", "bg": "#D7EFE5", "accent": "#2F7D63", "barColor": "#0F766E" }
+        },
+        {
+          "id": "meta-google-ads",
+          "title": "Meta & Google Ads Mastery for D2C Brands",
+          "instructor": "Karan Singh",
+          "rating": 4.8,
+          "reviews": "4,870",
+          "meta": "18 total hours · 88 lectures · Intermediate",
+          "price": "₹549",
+          "originalPrice": "₹3,199",
+          "badge": { "text": "Highest rated", "variant": "peach" },
+          "thumb": { "symbol": "ADS", "bg": "#DCE8FA", "accent": "#3B6EB8", "barColor": "#2563EB" }
+        },
+        {
+          "id": "product-marketing-b2b",
+          "title": "B2B SaaS Product Marketing & Positioning",
+          "instructor": "Meera Joshi",
+          "rating": 4.6,
+          "reviews": "2,640",
+          "meta": "14 total hours · 62 lectures · Intermediate",
+          "price": "₹499",
+          "originalPrice": "₹2,799",
+          "badge": { "text": "New", "variant": "mint" },
+          "thumb": { "symbol": "GTM", "bg": "#E7DFF9", "accent": "#6B52D9", "barColor": "#5B3DF5" }
+        }
+      ],
+      "Communication": [
+        {
+          "id": "spoken-english-fluency",
+          "title": "Spoken English & Workplace Fluency",
+          "instructor": "Aditi Kulkarni",
+          "rating": 4.7,
+          "reviews": "15,820",
+          "meta": "22 total hours · 104 lectures · Beginner",
+          "price": "₹449",
+          "originalPrice": "₹2,499",
+          "badge": { "text": "Bestseller", "variant": "yellow" },
+          "thumb": { "symbol": "EN", "bg": "#E7DFF9", "accent": "#6B52D9", "barColor": "#5B3DF5" }
+        },
+        {
+          "id": "tech-interview-comm",
+          "title": "Cracking Behavioral & Tech Interviews",
+          "instructor": "Rohan Mehta",
+          "rating": 4.8,
+          "reviews": "7,910",
+          "meta": "14 total hours · 64 lectures · All levels",
+          "price": "₹499",
+          "originalPrice": "₹2,799",
+          "badge": { "text": "Highest rated", "variant": "peach" },
+          "thumb": { "symbol": "HR", "bg": "#F7E1D3", "accent": "#B0572A", "barColor": "#C2410C" }
+        },
+        {
+          "id": "executive-storytelling",
+          "title": "Presentation & Storytelling for Leaders",
+          "instructor": "Aditi Kulkarni",
+          "rating": 4.6,
+          "reviews": "4,320",
+          "meta": "12 total hours · 52 lectures · Intermediate",
+          "price": "₹449",
+          "originalPrice": "₹2,499",
+          "badge": null,
+          "thumb": { "symbol": "PR", "bg": "#DCE8FA", "accent": "#3B6EB8", "barColor": "#2563EB" }
+        },
+        {
+          "id": "business-writing-clarity",
+          "title": "Clear Business Writing & Documentation",
+          "instructor": "Aditi Kulkarni",
+          "rating": 4.7,
+          "reviews": "3,150",
+          "meta": "10 total hours · 46 lectures · Beginner",
+          "price": "₹449",
+          "originalPrice": "₹2,199",
+          "badge": { "text": "New", "variant": "mint" },
+          "thumb": { "symbol": "DOC", "bg": "#D7EFE5", "accent": "#2F7D63", "barColor": "#0F766E" }
+        }
+      ]
+    }
+  },
+  "topCategories": {
+    "eyebrow": "TOP CATEGORIES",
+    "title": "Explore by category",
+    "items": [
+      {
+        "name": "Development",
+        "coursesCount": "48 courses",
+        "icon": "code",
+        "iconBg": "#EDE9FE",
+        "iconColor": "#5B3DF5"
+      },
+      {
+        "name": "Data Science",
+        "coursesCount": "31 courses",
+        "icon": "chart",
+        "iconBg": "#D1FAE5",
+        "iconColor": "#0F766E"
+      },
+      {
+        "name": "AI & ChatGPT",
+        "coursesCount": "14 courses",
+        "icon": "sparkle",
+        "iconBg": "#DBEAFE",
+        "iconColor": "#2563EB"
+      },
+      {
+        "name": "Design",
+        "coursesCount": "26 courses",
+        "icon": "design",
+        "iconBg": "#FFEDD5",
+        "iconColor": "#C2410C"
+      },
+      {
+        "name": "Business",
+        "coursesCount": "22 courses",
+        "icon": "briefcase",
+        "iconBg": "#FEF3C7",
+        "iconColor": "#A16207"
+      },
+      {
+        "name": "Finance",
+        "coursesCount": "18 courses",
+        "icon": "trend",
+        "iconBg": "#D1FAE5",
+        "iconColor": "#0F766E"
+      },
+      {
+        "name": "Marketing",
+        "coursesCount": "22 courses",
+        "icon": "megaphone",
+        "iconBg": "#FFEDD5",
+        "iconColor": "#C2410C"
+      },
+      {
+        "name": "Communication",
+        "coursesCount": "15 courses",
+        "icon": "chat",
+        "iconBg": "#EDE9FE",
+        "iconColor": "#5B3DF5"
+      }
+    ]
+  },
+  "learnersViewing": {
+    "title": "Learners are viewing",
+    "courses": [
+      {
+        "id": "python-data-science",
+        "title": "Data Science & Machine Learning with Python",
+        "instructor": "Dr. Vikram Rao",
+        "rating": 4.8,
+        "reviews": "24,915",
+        "meta": "56 total hours · 240 lectures · Beginner",
+        "price": "₹599",
+        "originalPrice": "₹3,999",
+        "badge": { "text": "Bestseller", "variant": "yellow" },
+        "thumb": { "symbol": "Py", "bg": "#D7EFE5", "accent": "#2F7D63", "barColor": "#0F766E" }
+      },
+      {
+        "id": "figma-masterclass",
+        "title": "UI/UX Design Masterclass: Figma to Handoff",
+        "instructor": "Ananya Iyer",
+        "rating": 4.7,
+        "reviews": "11,602",
+        "meta": "28 total hours · 124 lectures · Intermediate",
+        "price": "₹549",
+        "originalPrice": "₹3,199",
+        "badge": { "text": "Highest rated", "variant": "peach" },
+        "thumb": { "symbol": "Ux", "bg": "#F7E1D3", "accent": "#B0572A", "barColor": "#C2410C" }
+      },
+      {
+        "id": "stock-market-finance",
+        "title": "Stock Market & Personal Finance, Decoded",
+        "instructor": "Kavya Sharma",
+        "rating": 4.6,
+        "reviews": "9,310",
+        "meta": "18 total hours · 72 lectures · All levels",
+        "price": "₹449",
+        "originalPrice": "₹2,499",
+        "badge": null,
+        "thumb": { "symbol": "₹", "bg": "#DCE8FA", "accent": "#3B6EB8", "barColor": "#2563EB" }
+      },
+      {
+        "id": "ai-apps-python-llms",
+        "title": "Build AI Apps with Python & LLMs",
+        "instructor": "Dr. Vikram Rao",
+        "rating": 4.7,
+        "reviews": "3,180",
+        "meta": "16 total hours · 64 lectures · Intermediate",
+        "price": "₹649",
+        "originalPrice": "₹3,999",
+        "badge": { "text": "New", "variant": "mint" },
+        "thumb": { "symbol": "AI", "bg": "#E7DFF9", "accent": "#6B52D9", "barColor": "#5B3DF5" }
+      },
+      {
+        "id": "nextjs-15-fullstack",
+        "title": "Full-Stack Web Development with Next.js 15",
+        "instructor": "Rohan Mehta",
+        "rating": 4.7,
+        "reviews": "18,240",
+        "meta": "42 total hours · 186 lectures · Beginner",
+        "price": "₹499",
+        "originalPrice": "₹3,199",
+        "badge": { "text": "Bestseller", "variant": "yellow" },
+        "thumb": { "symbol": "</>", "bg": "#E7DFF9", "accent": "#6B52D9", "barColor": "#4F46E5" }
+      },
+      {
+        "id": "complete-javascript",
+        "title": "The Complete JavaScript Course: Zero to Expert",
+        "instructor": "Neha Gupta",
+        "rating": 4.8,
+        "reviews": "32,104",
+        "meta": "58 total hours · 312 lectures · All levels",
+        "price": "₹549",
+        "originalPrice": "₹3,499",
+        "badge": { "text": "Highest rated", "variant": "peach" },
+        "thumb": { "symbol": "JS", "bg": "#F2EDBE", "accent": "#7E6D1F", "barColor": "#8E7B21" }
+      }
+    ]
+  },
+  "whyLearnova": {
+    "eyebrow": "WHY LEARNOVA",
+    "title": "Learning designed for real outcomes",
+    "featured": {
+      "title": "Watch, read, practise — in one player",
+      "description": "HD lessons with chapters and captions, PDF notes beside every lecture, and a quiz after each section.",
+      "ctaText": "See the player",
+      "ctaLink": "/learn/nextjs-15-fullstack",
+      "syllabusHeader": "Section 3 · State & data flow",
+      "syllabusItems": [
+        { "title": "Lifting state up", "meta": "14:10", "active": true },
+        { "title": "Section 3 notes (PDF)", "meta": "PDF", "active": false },
+        { "title": "Context API", "meta": "12:22", "active": false },
+        { "title": "Quiz: State & data flow", "meta": "10 Qs", "active": false }
+      ]
+    },
+    "cards": [
+      {
+        "title": "Notes you keep",
+        "description": "Downloadable PDF notes and cheat-sheets for every section, available offline.",
+        "icon": "document",
+        "iconBg": "#FFEDD5",
+        "iconColor": "#C2410C"
+      },
+      {
+        "title": "Certificates that count",
+        "description": "Finish quizzes and projects to earn certificates you can share to LinkedIn.",
+        "icon": "award",
+        "iconBg": "#FEF3C7",
+        "iconColor": "#B45309"
+      },
+      {
+        "title": "Learn on any device",
+        "description": "Pick up where you left off on web, Android or iOS.",
+        "icon": "phone",
+        "iconBg": "#DBEAFE",
+        "iconColor": "#2563EB"
+      },
+      {
+        "title": "Mentor Q&A",
+        "description": "Ask under any lecture and get answers from instructors and mentors.",
+        "icon": "chat",
+        "iconBg": "#D1FAE5",
+        "iconColor": "#059669"
+      }
+    ]
+  },
+  "learnerStories": {
+    "eyebrow": "LEARNER STORIES",
+    "title": "See what others are achieving",
+    "footnote": "Placeholder stories for layout — use real, consented learner quotes at launch.",
+    "stories": [
+      {
+        "quote": "\"I went from a BPO job to a developer role in 7 months. The projects made all the difference in interviews.\"",
+        "name": "Priya N.",
+        "role": "Frontend Developer, Bengaluru",
+        "initials": "PN",
+        "avatarBg": "#5B3DF5",
+        "courseId": "nextjs-15-fullstack"
+      },
+      {
+        "quote": "\"The Figma masterclass is the most practical design course I've taken. I rebuilt my portfolio during it.\"",
+        "name": "Arjun K.",
+        "role": "Product Designer, Pune",
+        "initials": "AK",
+        "avatarBg": "#EA580C",
+        "courseId": "figma-masterclass"
+      },
+      {
+        "quote": "\"Short videos plus PDF notes fit perfectly around my college schedule.\"",
+        "name": "Sneha R.",
+        "role": "Data Analyst, Hyderabad",
+        "initials": "SR",
+        "avatarBg": "#15803D",
+        "courseId": "python-data-science"
+      }
+    ]
+  },
+  "promoCards": {
+    "business": {
+      "eyebrow": "LEARNOVA BUSINESS",
+      "title": "Upskill your team with one subscription",
+      "description": "Bulk seats, admin reports, custom learning paths and GST invoicing for companies and colleges.",
+      "ctaText": "Get Learnova Business"
+    },
+    "teach": {
+      "eyebrow": "TEACH ON LEARNOVA",
+      "title": "Become an instructor",
+      "description": "Upload video lessons and PDF notes, set your price and reach learners across India. We handle payments and hosting.",
+      "ctaText": "Start teaching today"
+    }
+  },
+  "ctaBanner": {
+    "title": "Start learning today",
+    "subtitle": "24 free courses. No card required.",
+    "primaryCta": "Sign up for free",
+    "secondaryCta": "Browse courses"
+  },
+  "footer": {
+    "businessPromptPrefix": "Top companies choose ",
+    "businessPromptHighlight": "Learnova Business",
+    "businessPromptSuffix": " to build in-demand career skills.",
+    "companies": ["Northwind", "Acme Labs", "Kestrel", "Orbit", "Vertexa"],
+    "columns": [
+      {
+        "heading": "Certifications by skill",
+        "links": [
+          { "label": "Cloud certification", "to": "/courses" },
+          { "label": "Data science certificate", "to": "/courses" },
+          { "label": "Web development certificate", "to": "/courses" },
+          { "label": "UI/UX certificate", "to": "/courses" },
+          { "label": "See all certifications", "to": "/courses" }
+        ]
+      },
+      {
+        "heading": "Popular courses",
+        "links": [
+          { "label": "Next.js full-stack", "to": "/courses/nextjs-15-fullstack" },
+          { "label": "Python for data science", "to": "/courses/python-data-science" },
+          { "label": "Figma masterclass", "to": "/courses/figma-masterclass" },
+          { "label": "Stock market basics", "to": "/courses/stock-market-finance" },
+          { "label": "Spoken English", "to": "/courses/spoken-english-fluency" }
+        ]
+      },
+      {
+        "heading": "About",
+        "links": [
+          { "label": "About us", "to": "/courses" },
+          { "label": "Careers", "to": "/courses" },
+          { "label": "Teach on Learnova", "to": "/courses" },
+          { "label": "Blog", "to": "/blog" },
+          { "label": "Contact us", "to": "/courses" }
+        ]
+      },
+      {
+        "heading": "Legal & support",
+        "links": [
+          { "label": "Help and support", "to": "/courses" },
+          { "label": "Terms", "to": "/courses" },
+          { "label": "Privacy policy", "to": "/courses" },
+          { "label": "Refund policy", "to": "/courses" },
+          { "label": "Sitemap", "to": "/courses" }
+        ]
+      }
+    ],
+    "copyright": "© 2026 Learnova Edtech Pvt. Ltd.",
+    "bottomLinks": ["Cookie settings", "Accessibility", "English"]
+  }
+}
